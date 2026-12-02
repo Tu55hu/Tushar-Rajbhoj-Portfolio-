@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tushar Rajbhoj – Automation Engineer</title>
+<meta name="description" content="Tushar Rajbhoj, Automation Engineer from Nashik. PLC &amp; HMI programming, robot integration, commissioning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+:root{--bg:#EEF2F6;--panel:#FFFFFF;--ink:#14243B;--mute:#55657C;--line:#C5D0DD;--amber:#E39A00;--amberbg:#FFF1CF;
+--h:'Barlow Condensed','Arial Narrow',Arial,sans-serif;--b:'Barlow','Segoe UI',Roboto,Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1A2B;--panel:#162538;--ink:#E8EEF6;--mute:#9DB0C7;--line:#2C4059;--amber:#FFB81C;--amberbg:#3A2E10}}
+:root[data-theme="dark"]{--bg:#0E1A2B;--panel:#162538;--ink:#E8EEF6;--mute:#9DB0C7;--line:#2C4059;--amber:#FFB81C;--amberbg:#3A2E10}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--b);-webkit-text-size-adjust:100%}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:44px 0 28px}
+.loc{color:var(--mute);margin:0 0 6px;font-weight:500}
+h1{font:700 clamp(46px,13vw,92px)/.92 var(--h);margin:0;letter-spacing:-.01em}
+h1 span{display:block;overflow:hidden}
+h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:up .8s cubic-bezier(.2,.8,.2,1) 2.6s forwards}
+h1 span:nth-child(2) i{animation-delay:2.75s}
+.role{font:600 clamp(20px,5vw,28px)/1.2 var(--h);color:var(--amber);margin:14px 0 0;min-height:1.3em}
+.role b{display:inline-block;width:2px;height:1em;background:var(--amber);vertical-align:-.12em;margin-left:3px;animation:bl 1s steps(1) infinite}
+.obj{max-width:62ch;margin:16px 0 0;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cta a{padding:11px 18px;border:1.5px solid var(--ink);border-radius:6px;text-decoration:none;font-weight:600;transition:background .2s,color .2s,transform .2s}
+.cta a:first-child{background:var(--ink);color:var(--bg)}
+.cta a:hover{background:var(--amber);border-color:var(--amber);color:#14243B;transform:translateY(-2px)}
+.rung{width:100%;max-width:520px;margin-top:26px;overflow:visible}
+.rung text{fill:var(--mute);font:600 12px var(--b);text-anchor:middle}
+.rung .rail{stroke:var(--ink);stroke-width:3}
+.rung .base{stroke:var(--line);stroke-width:2.5;fill:none}
+.rung .hot{stroke:var(--amber);stroke-width:3;fill:none;stroke-dasharray:1;stroke-dashoffset:1;animation:flow .45s linear forwards}
+.rung .ct{stroke:var(--ink);stroke-width:3}
+.rung .coil{stroke:var(--ink);stroke-width:3;fill:none}
+.rung .lit{animation:lit .3s forwards}
+.rung .glow{fill:var(--amber);opacity:0;animation:glow .5s 2.6s forwards}
+main{position:relative;padding-left:34px;--p:0}
+main::before,main::after{content:"";position:absolute;left:11px;top:0;width:4px;border-radius:2px}
+main::before{bottom:0;background:var(--line)}
+main::after{height:calc(var(--p)*100%);background:var(--amber);transition:height .15s linear}
+section{position:relative;padding:34px 0 10px}
+section>h2{font:700 clamp(30px,7vw,40px)/1 var(--h);margin:0 0 18px;position:relative}
+section>h2::before{content:"";position:absolute;left:-34px;top:.28em;width:26px;height:4px;background:var(--line);transition:background .4s}
+section>h2::after{content:"";position:absolute;left:-10px;top:calc(.28em - 6px);width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--line);transition:all .4s}
+section.on>h2::before{background:var(--amber)}
+section.on>h2::after{border-color:var(--amber);background:var(--amber)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px}
+.stat strong{display:block;font:700 44px/1 var(--h);color:var(--amber)}
+.stat span{display:block;margin-top:6px;color:var(--mute);font-size:14.5px;line-height:1.35}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 18px 12px;margin-bottom:14px}
+.job:first-of-type{border-left:5px solid var(--amber)}
+.date{color:var(--mute);font-size:14px;font-weight:500;margin:0}
+.job h3{font:700 21px/1.2 var(--h);margin:4px 0 10px}
+ul{margin:0;padding-left:20px}
+li{margin:0 0 6px}
+li::marker{color:var(--amber)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px 12px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);border-color:var(--amber)}
+.card h3{font:700 20px/1.2 var(--h);margin:0 0 8px}
+.card p{margin:0 0 8px;color:var(--mute);font-size:15px}
+.card ul{color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 6px}
+.chips li{margin:0;padding:6px 13px;border:1.5px solid var(--line);background:var(--panel);border-radius:99px;font-size:14.5px;font-weight:500;transition:all .2s}
+.chips li:hover{background:var(--amberbg);border-color:var(--amber);transform:translateY(-2px)}
+.sub{font:600 18px var(--h);margin:18px 0 8px;color:var(--mute)}
+.edu{margin-bottom:12px;padding:14px 18px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.edu h3{font:700 18px/1.25 var(--h);margin:0 0 4px}
+.edu p{margin:0;color:var(--mute);font-size:15px}
+footer{padding:40px 0 120px;color:var(--mute)}
+.js [data-v]:not(.cur){display:none}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:var(--panel);border-top:1px solid var(--line)}
+.tabs a{flex:1;max-width:150px;text-align:center;padding:10px 2px;border-radius:6px;font:600 14px/1 var(--b);text-decoration:none;color:var(--mute);border-top:3px solid transparent;transition:background .2s,color .2s}
+.tabs a:hover{background:var(--amberbg)}
+.tabs a[aria-current]{color:var(--ink);background:var(--amberbg);border-top-color:var(--amber)}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:26px 0 0}
+.btn{padding:11px 18px;border:1.5px solid var(--ink);border-radius:6px;text-decoration:none;font-weight:600;transition:background .2s,color .2s,transform .2s}
+.btn.pri{background:var(--ink);color:var(--bg);margin-left:auto}
+.btn:hover{background:var(--amber);border-color:var(--amber);color:#14243B;transform:translateY(-2px)}
+.swap{animation:vin .45s ease both}
+body{background-image:linear-gradient(color-mix(in srgb,var(--line) 40%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--line) 40%,transparent) 1px,transparent 1px);background-size:32px 32px}
+.tabs a{position:relative}
+.tabs a[aria-current]::before{content:"";position:absolute;top:5px;right:6px;width:6px;height:6px;border-radius:50%;background:#2FBF71}
+@media (max-width:420px){.tabs a{font-size:12.5px}}
+.devs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.dev{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:30px 12px 14px;text-align:center;overflow:hidden}
+.dev::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,var(--line) 0 10px,transparent 10px 16px);border-bottom:1px solid var(--line)}
+.dev::after{content:"";position:absolute;right:10px;top:21px;width:8px;height:8px;border-radius:50%;background:#2FBF71;animation:blk 1.6s infinite}
+.dev svg{width:100%;max-width:150px;height:auto;display:block;margin:0 auto 8px}
+.dev h3{font:700 18px/1.2 var(--h);margin:0 0 4px}
+.dev p{margin:0;color:var(--mute);font-size:13.5px;line-height:1.35}
+.dev .b{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.dev .t{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round}
+.dev .k{fill:var(--ink)}
+.dev .arm{fill:none;stroke:var(--amber);stroke-width:6;stroke-linecap:round}
+.dev .l{fill:#2FBF71;animation:blk 1.8s calc(var(--i)*.22s) infinite}
+.dev .bar{fill:var(--amber);transform-box:fill-box;transform-origin:50% 100%;animation:bar 2s calc(var(--i)*.3s) ease-in-out infinite alternate}
+.dev .spin{animation:spin 1.4s linear infinite}
+.dev .a1{animation:sw1 3.2s ease-in-out infinite alternate}
+.dev .a2{animation:sw2 2.2s ease-in-out infinite alternate}
+.dev .bx{fill:var(--amberbg);stroke:var(--amber);stroke-width:2;animation:mv 4s linear infinite}
+.dev .bx2{animation-delay:-2s}
+.dev .beam{stroke:var(--amber);stroke-width:1.5;stroke-dasharray:3 3;animation:blk 1s infinite}
+@keyframes blk{50%{opacity:.2}}
+@keyframes bar{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sw1{from{transform:rotate(-14deg)}to{transform:rotate(12deg)}}
+@keyframes sw2{from{transform:rotate(14deg)}to{transform:rotate(-20deg)}}
+@keyframes mv{from{transform:translateX(-26px)}to{transform:translateX(124px)}}
+@media (prefers-reduced-motion:reduce){.dev *,.dev::after{animation:none!important}}
+@keyframes vin{from{opacity:0;transform:translateY(12px)}}
+@media (prefers-reduced-motion:reduce){.swap{animation:none}}
+footer p{margin:0 0 6px}
+footer .sig{font:700 26px var(--h);color:var(--ink);margin-top:14px}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .rv.on{opacity:1;transform:none}
+@keyframes up{to{transform:none}}
+@keyframes bl{50%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:0}}
+@keyframes lit{to{fill:var(--amber);stroke:var(--amber)}}
+@keyframes glow{to{opacity:.35}}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+h1 span i{transform:none;animation:none}
+.rung .hot{animation:none;stroke-dashoffset:0}
+.rung .glow{animation:none;opacity:.35}
+.rung .lit{animation:none;fill:var(--amber);stroke:var(--amber)}
+.role b{animation:none}
+.js .rv{opacity:1;transform:none;transition:none}
+main::after{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header data-v="home">
+<p class="loc">Nashik</p>
+<h1 aria-label="Tushar Rajbhoj"><span><i>Tushar</i></span><span><i>Rajbhoj</i></span></h1>
+<p class="role" id="role" aria-label="Automation Engineer">Automation Engineer<b></b></p>
+<p class="obj">Knowledgeable Automation Engineer with experience in programming, troubleshooting and maintenance. Developed junior personnel to improve team capacity and capabilities. Meticulous in monitoring and issue identification for enhanced equipment performance.</p>
+<svg class="rung" id="rung" viewBox="0 0 400 100" role="img" aria-label="Ladder logic rung: PLC, HMI, Robot and VFD contacts energize the Commissioning coil"></svg>
+<div class="cta"><a href="mailto:Tushar.rajbhoj@gmail.com">Tushar.rajbhoj@gmail.com</a><a href="tel:770042009">770042009</a><a href="#experience">View experience</a></div>
+</header>
+
+<main id="main">
+<section class="rv" data-v="home"><h2>Project results</h2>
+<div class="stats">
+<div class="stat"><strong data-n="25" data-s="%">25%</strong><span>Reduced production time</span></div>
+<div class="stat"><strong data-n="50" data-s="%">50%</strong><span>Reduced manpower</span></div>
+<div class="stat"><strong data-n="575" data-s="">575</strong><span>Sq. feet of workspace saved</span></div>
+<div class="stat"><strong data-n="63" data-s="%">63%</strong><span>Reduced production losses</span></div>
+</div>
+<p class="date" style="margin-top:10px">Manual SPM merge with robot</p>
+</section>
+
+<section class='rv' data-v='home'><h2>Devices I work with</h2><div class='devs'>
+<div class='dev'><svg viewBox='0 0 120 90' aria-hidden='true'><rect class='b' x='12' y='12' width='96' height='66' rx='5'/><rect class='t' x='20' y='20' width='38' height='14' rx='2'/><circle class='l' cx='70' cy='27' r='3' style='--i:0'/><circle class='l' cx='82' cy='27' r='3' style='--i:1'/><circle class='l' cx='94' cy='27' r='3' style='--i:2'/><circle class='l' cx='24' cy='46' r='3' style='--i:3'/><circle class='l' cx='36' cy='46' r='3' style='--i:4'/><circle class='l' cx='48' cy='46' r='3' style='--i:5'/><circle class='l' cx='60' cy='46' r='3' style='--i:6'/><circle class='l' cx='72' cy='46' r='3' style='--i:7'/><circle class='l' cx='84' cy='46' r='3' style='--i:8'/><path class='t' d='M20 58h80M20 72h80M20 58v14M30 58v14M40 58v14M50 58v14M60 58v14M70 58v14M80 58v14M90 58v14M100 58v14'/></svg><h3>Siemens PLC</h3><p>TIA Portal logic, I/O checks, FAT/SAT</p></div>
+<div class='dev'><svg viewBox='0 0 120 90' aria-hidden='true'><rect class='b' x='14' y='8' width='92' height='72' rx='6'/><rect class='t' x='22' y='16' width='76' height='46' rx='2'/><rect class='bar' x='30' y='36' width='10' height='22' style='--i:0'/><rect class='bar' x='44' y='26' width='10' height='32' style='--i:1'/><rect class='bar' x='58' y='32' width='10' height='26' style='--i:2'/><rect class='bar' x='72' y='22' width='10' height='36' style='--i:3'/><circle class='k' cx='40' cy='71' r='2.5'/><circle class='k' cx='60' cy='71' r='2.5'/><circle class='k' cx='80' cy='71' r='2.5'/></svg><h3>HMI and SCADA</h3><p>Screens, integration, operational testing</p></div>
+<div class='dev'><svg viewBox='0 0 120 90' aria-hidden='true'><rect class='b' x='8' y='12' width='48' height='66' rx='4'/><rect class='t' x='14' y='18' width='36' height='14' rx='2'/><path class='t' d='M20 25h28'/><circle class='l' cx='46' cy='42' r='3' style='--i:0'/><rect class='t' x='16' y='50' width='10' height='8'/><rect class='t' x='30' y='50' width='10' height='8'/><rect class='t' x='16' y='64' width='10' height='8'/><rect class='t' x='30' y='64' width='10' height='8'/><path class='t' d='M56 45h14'/><circle class='b' cx='92' cy='45' r='22'/><g class='spin' style='transform-origin:92px 45px'><path class='t' d='M92 45v-16M92 45l14 8M92 45l-14 8'/></g><circle class='k' cx='92' cy='45' r='3'/></svg><h3>ABB VFD</h3><p>Drive tuning, over current and deceleration faults</p></div>
+<div class='dev'><svg viewBox='0 0 120 90' aria-hidden='true'><rect class='b' x='8' y='28' width='52' height='34' rx='4'/><path class='t' d='M20 28v34M28 28v34'/><rect class='b' x='60' y='41' width='22' height='8'/><circle class='b' cx='98' cy='45' r='16'/><g class='spin' style='transform-origin:98px 45px'><path class='t' d='M98 29v6M98 61v-6M82 45h6M114 45h-6'/><circle class='k' cx='98' cy='36' r='2'/></g><rect class='b' x='94' y='18' width='8' height='7'/><circle class='l' cx='98' cy='21.5' r='1.8' style='--i:0'/></svg><h3>Servo drive and encoder</h3><p>Encoder feedback and positioning</p></div>
+<div class='dev'><svg viewBox='0 0 120 90' aria-hidden='true'><rect class='b' x='38' y='72' width='44' height='10' rx='2'/><g class='a1' style='transform-origin:60px 72px'><path class='arm' d='M60 72V38'/><g class='a2' style='transform-origin:60px 38px'><path class='arm' d='M60 38L92 28'/><path class='t' d='M92 28l4 9M92 28l9 3'/><circle class='b' cx='60' cy='38' r='5'/></g><circle class='b' cx='60' cy='72' r='5'/></g></svg><h3>FANUC, KUKA, OTC robots</h3><p>Robot integration and handling</p></div>
+<div class='dev'><svg viewBox='0 0 120 90' aria-hidden='true'><rect class='b' x='4' y='62' width='112' height='12' rx='6'/><circle class='t' cx='18' cy='68' r='3'/><circle class='t' cx='38' cy='68' r='3'/><circle class='t' cx='58' cy='68' r='3'/><circle class='t' cx='78' cy='68' r='3'/><circle class='t' cx='98' cy='68' r='3'/><path class='t' d='M14 74v10M106 74v10'/><rect class='b' x='56' y='12' width='10' height='10' rx='2'/><path class='beam' d='M61 22v22'/><rect class='bx' x='0' y='42' width='20' height='20'/><rect class='bx bx2' x='0' y='42' width='20' height='20'/></svg><h3>Conveyor system</h3><p>Zone-wise I/O, sequencing, pallet transfer</p></div>
+</div></section>
+<section class="rv" data-v="experience"><h2>Experience</h2><div id="exp"></div></section>
+
+<section class="rv" data-v="projects"><h2>Projects</h2><div class="grid" id="proj"></div></section>
+
+<section class="rv" data-v="skills"><h2>Technical proficiency</h2>
+<ul class="chips"><li>Troubleshooting</li><li>Project Management</li><li>PLC &amp; HMI Programing</li><li>Robot Integration (FANUC, OTC, KUKA)</li><li>Design PLC panel</li><li>Communication &amp; Installation</li></ul>
+<p class="sub">Skills</p>
+<ul class="chips"><li>Self-confident</li><li>Learning ability</li><li>Problem-solving</li></ul>
+<p class="sub">Software</p>
+<ul class="chips"><li>TIA PORTAL</li><li>V-ASSISTANCE</li><li>FLEXISOFT</li><li>AUTOCAD</li><li>LOGOSOFT</li><li>ISPSOFT</li><li>AUTOMATION SUITE</li><li>FANUC LADDER-III</li><li>DIA SCREEN</li><li>ZWCAD</li><li>WLP SOFT</li><li>DOP SHOP</li><li>NB DESIGNER</li><li>DRIVE COMPOSER</li></ul>
+</section>
+
+<section class="rv" data-v="about"><h2>Education</h2>
+<div class="edu"><h3>BACHELOR DEGREE IN ELECTRICAL ENGG. | LOGMEER | NASHIK, MH</h3><p>Mark: 68.00% &nbsp;•&nbsp; Passing year 2022</p></div>
+<div class="edu"><h3>POST DIPLOMA IN MECHATRONIC | INDO-GERMAN TOOL ROOM | AURANGABAD, MH</h3><p>Mark: 70.41% &nbsp;•&nbsp; Passing year 2018</p></div>
+<div class="edu"><h3>DIPLOMA IN ELECTRICAL ENGG. | LATE ANNASAHEB PATIL POLYTECHNIC COLLEGE | NASHIK, MH</h3><p>Mark: 62.85% &nbsp;•&nbsp; Passing year 2017</p></div>
+</section>
+
+<section class="rv" data-v="about"><h2>Certificates &amp; achievements</h2>
+<ul class="chips"><li>MS-CIT</li><li>BASIC HTML</li><li>BASIC CSS</li></ul>
+<ul style="margin-top:14px">
+<li>Successfully completed the “HTML FOR BEGINNERS: LEARN HTML FROM BASIC “course</li>
+<li>Successfully completed the “HTML &amp; CSS 101 – RESPONSIVE COMPANY WEBSITE “course</li>
+<li>Successfully completed the “DIGITISED PNEUMATICS FOR SMART PRODUCTION SYSTEMS. “Course offered by Reliable Autotech Pvt ltd</li>
+<li>Successfully completed THE “FESTO SERVO DRIVE CONFRIGRUTION TRAINING “offered by Reliable Autotech Pvt ltd</li>
+<li>Received the “Team of the Quarter Award” for exceptional team performance at Reliable Autotech Pvt. Ltd.</li>
+<li>Awarded the “Spot Recognition Reward” for outstanding individual contribution at Reliable Autotech Pvt. Ltd.</li>
+</ul></section>
+
+<section class="rv" data-v="about"><h2>Personal dossier</h2>
+<ul><li>Full name : Tushar Bapu Rajbhoj</li><li>Linguistic ability : Marathi ,Hindi, English.</li><li>Hobbies : Playing chess , Playing puzzle games</li></ul>
+</section>
+</main>
+<div class="pager" id="pager"></div>
+
+<footer>
+<p>I hereby declare that the details furnished above are true to the best of my knowledge and belief</p>
+<p class="sig">TUSHAR RAJBHOJ</p>
+</footer>
+<nav class="tabs" id="tabs" aria-label="Pages"></nav>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var J=[
+["FEB 2025 - PRESENT","AUTOMATION ENGINEER | ARMSTRONG MACHINE BUILDERS PVT. LTD| NASHIK",["Analyzing customer requirements, studying specification and DAP Preparation","Preparing BOM of PLC panel and HMI according to project Demand","Make Io list, device list, cluster list and architectures layouts","Developed logic as per project requirement use programming software such as Siemens -TIA portal","Installation, Commissioning and troubleshooting."]],
+["NOV 2024 – FEB 2025 2 MONTH 15 DAYS","AUTOMATION ENGINEER |MUNGI ENGINEEER’S PVT LTD | NASHIK",["Diagnose and resolve issues related to PLC programs in real-time to minimize downtime of presses.","Modify existing PLC programs to optimize press performance, address recurring faults, and implement process improvements.","Collaborate with the maintenance team to carry out routine checks and ensure all PLC systems are functioning properly.","Develop and implement PLC programs for newly installed presses or auxiliary equipment, ensuring seamless integration with existing systems.","Maintain updated documentation of all PLC programs, including wiring diagrams, logic flowcharts, and ladder diagrams, for troubleshooting and reference."]],
+["APRIL 2021- NOV 2024 – 3 YEAR 7 MONTH","AUTOMATION ENGINEER |RELIABLE AUTOTECH PVT LTD | NASHIK",["Analyzing customer requirements, studying specification and executing the Design solution","Drawing, Power Distribution Diagram, Control Diagram for PLC control panel. in ZW Cad software.","Preparing Bill of material according to project Demand","Coordination with the Supplier regarding project material","Developed logic as per project requirement use programming software such as Siemens -TIA portal, Delta -ISP soft, Fanuc -Fanuc ladder-III","Installation, Commissioning and troubleshooting.","Good handling of FANUC, KUKA and OTC Robots"]],
+["FEB 2020 – MARCH 2021 - 1 YEAR 1 MONTH","AUTOMATION ENGINEER |RELIABLE AUTOTECH PVT LTD –THROUGH NAPS| NASHIK",["Completed electrical work, including maintenance, installation and repairs.","Managed technical projects utilizing best practices for designing automation plans."]],
+["NOV 2019- FEB 2020 – 3 MONTH","QUALITY CONTROL INSPECTOR | POLYCAB INDIA PVT LTD | NASHIK",["Monitor operations to ensure that they meet production standards.","Inspected and tested products, parts and materials for conformity with specifications and standards.","Take magnetic and thermal test.","Checked printing and packaging as par standard."]],
+["MAY 2018 - NOV 2018 - 6 MONTH","TRAINEE ENGINEER| KSPG AUTOMOTIVE PVT LTD | PUNE",["Checked work throughout production phases for good quality control."]]];
+var P=[
+["SPOT WELDING ROBOTIC LINE","Spot welding line was devolved, with the KUKA robot being used to construct the item. The line is semi- automated and has an operator base for loading and unloading. We create weld fixtures and plc panels in- hous"],
+["MANUAL SPM MERGE WITH ROBOT","Reduced production time by 25%, reduced manpower by 50%, saved 575 sq. feet of workspace, and reduced production losses by 63%. Manually tack weld SPM merging with exiting Fanuc robot using PMC AND RSR LOGIC."],
+["LEASER MARKING SPM","To verify part manufacture, mark the QR code with the component number and production date and time. Using the Keyence marking machine and Siemens PLC"],
+["RETROFITTED COILING SPM","The operation of this machine requires human control and requires full-time labor. We upgraded the semi-automated system's main control panel and added a new PLC panel. Use this change machine right now to automatically adjust the coil diameter using a recipe."],
+["RETROFITTED SURFACE GRINDER","The antiquated logic of this surface grinder is based on contactors. The PCB card, which is used to set the cut limit, cannot be fixed. There is no wiring or control diagram available for maintenance work when a PCB card burns out. A new control panel is being manufactured. creation of PLC foundational logic based on operational requirements and For protection and simple speed control, motors are equipped with contactors and MCBs; a VFD is used to operate the cross feed motor."],
+["RGV COMMISSIONING",["Performed RGV commissioning, functional testing, and troubleshooting to ensure reliable and safe system operation.","Troubleshot PLC logic, drive-related faults, communication issues, and operational interlocks.","Enhanced existing PLC logic to improve RGV movement, positioning accuracy, fault handling, and operational reliability."]],
+["VRC COMMISSIONING",["Commissioned VRC systems, including functional testing, load trials, positioning, and operational sequence validation.","Troubleshot ABB VFD-related issues, encoder feedback, positioning deviations, over current faults, and deceleration-related problems.","Optimized drive parameters and enhanced PLC logic to improve positioning accuracy, motion stability, and smooth operation under varying load conditions."]],
+["CONVEYOR SYSTEM COMMISSIONING",["Executed conveyor commissioning, zone-wise input/output testing, functional validation, and system integration.","Troubleshot conveyor sequence issues, sensor faults, interlocks, drive faults, and pallet transfer/misalignment issues.","Modified and enhanced PLC logic to improve conveyor sequencing, fault recovery, interlocking, and overall system performance.","Supported SCADA/HMI integration, operational testing, throughput trials, and customer validation activities."]],
+["SYSTEM INTEGRATION & SITE SUPPORT",["Performed PLC I/O checks, FAT/SAT activities, functional testing, and end-to-end integration of warehouse automation equipment.","Coordinated with cross-functional teams and customer personnel to resolve site issues and support commissioning, testing, and handover activities."]]];
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function ul(a){return '<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+document.getElementById('exp').innerHTML=J.map(function(j){return '<div class="job"><p class="date">'+esc(j[0])+'</p><h3>'+esc(j[1])+'</h3>'+ul(j[2])+'</div>'}).join('');
+document.getElementById('proj').innerHTML=P.map(function(p){return '<div class="card"><h3>'+esc(p[0])+'</h3>'+(typeof p[1]=='string'?'<p>'+esc(p[1])+'</p>':ul(p[1]))+'</div>'}).join('');
+
+// Hero ladder rung
+(function(){
+var cx=[60,125,190,255],lb=['PLC','HMI','ROBOT','VFD'],seg=[[8,53],[67,118],[132,183],[197,248],[262,322],[338,392]],y=60,s='';
+s+='<line class="rail" x1="8" y1="30" x2="8" y2="90"/><line class="rail" x1="392" y1="30" x2="392" y2="90"/>';
+seg.forEach(function(g,i){var d=(i*.45).toFixed(2);s+='<path class="base" d="M'+g[0]+' '+y+'H'+g[1]+'"/><path class="hot" pathLength="1" style="animation-delay:'+d+'s" d="M'+g[0]+' '+y+'H'+g[1]+'"/>'});
+cx.forEach(function(c,i){var d=(i*.45+.4).toFixed(2);
+s+='<g><line class="ct lit" style="animation-delay:'+d+'s;stroke:var(--ink)" x1="'+(c-7)+'" y1="46" x2="'+(c-7)+'" y2="74"/><line class="ct lit" style="animation-delay:'+d+'s;stroke:var(--ink)" x1="'+(c+7)+'" y1="46" x2="'+(c+7)+'" y2="74"/><text x="'+c+'" y="94">'+lb[i]+'</text></g>'});
+s+='<circle class="glow" cx="330" cy="60" r="22"/><path class="coil lit" style="animation-delay:2.5s;stroke:var(--ink)" d="M324 44Q314 60 324 76M336 44Q346 60 336 76"/><text x="330" y="30">COMMISSIONING</text>';
+document.getElementById('rung').innerHTML=s})();
+
+// Role typing
+(function(){var el=document.getElementById('role');if(reduce)return;var t='Automation Engineer',i=0;el.firstChild.nodeValue='';
+function k(){i++;el.firstChild.nodeValue=t.slice(0,i);if(i<t.length)setTimeout(k,55)}setTimeout(k,2900)})();
+
+// Reveal + count up
+function count(e){var n=+e.dataset.n,s=e.dataset.s,t0=null;if(reduce){e.textContent=n+s;return}
+function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);e.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)}e.textContent='0'+s;requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');x.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('section').forEach(function(s){io.observe(s)});
+
+// Power-rail scroll fill
+var m=document.getElementById('main');
+function sc(){var r=m.getBoundingClientRect(),v=innerHeight*.6;m.style.setProperty('--p',Math.max(0,Math.min(1,(v-r.top)/r.height)))}
+addEventListener('scroll',sc,{passive:true});addEventListener('resize',sc);sc();
+
+// Multi-page views (hash routing)
+var V=['home','experience','projects','skills','about'],L=['Home','Experience','Projects','Skills','About'];
+var tabs=document.getElementById('tabs'),pg=document.getElementById('pager');
+tabs.innerHTML=V.map(function(v,i){return '<a href="#'+v+'">'+L[i]+'</a>'}).join('');
+function show(first){var i=V.indexOf(location.hash.slice(1));if(i<0)i=0;
+document.querySelectorAll('[data-v]').forEach(function(e){var c=e.dataset.v==V[i];e.classList.toggle('cur',c);if(c&&!first){e.classList.remove('swap');void e.offsetWidth;e.classList.add('swap')}});
+tabs.querySelectorAll('a').forEach(function(a,j){if(j==i)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+pg.innerHTML=(i>0?'<a class="btn" href="#'+V[i-1]+'">Previous: '+L[i-1]+'</a>':'<span></span>')+(i<V.length-1?'<a class="btn pri" href="#'+V[i+1]+'">Next: '+L[i+1]+'</a>':'');
+if(!first)scrollTo(0,0);sc()}
+addEventListener('hashchange',function(){show()});show(true);
+</script>
+</body>
+</html>
